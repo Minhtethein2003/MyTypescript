@@ -1,0 +1,33 @@
+.listcontain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.li{
+    border: 2px solid #555353;
+    border-radius: 10px;
+    padding: 15px;
+    color: #555353;
+    background-color: aquamarine;
+}
+.li:hover{
+    background-color: aqua;
+    font-size: 15px;
+}
+.header-image {
+    border-radius: 10px;
+    align-items: center;
+    margin: 0 auto;
+
+}
+.Image-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #555353;
+    background-color: aquamarine;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 100px;
+}
