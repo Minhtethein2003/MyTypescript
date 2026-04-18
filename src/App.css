@@ -31,3 +31,57 @@
     border-radius: 10px;
     width: 100px;
 }
+button{
+    text-align: center;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: aquamarine;
+}
+button:hover{
+    background-color: rgb(124, 223, 223);
+
+}
+.button{
+    text-align: center;
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: aquamarine;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+}
+.button:hover{
+    background-color: rgb(124, 223, 223);
+
+}
+.text{
+    text-align: center;
+    color: #555353;
+    font-size: 40px;
+}
+.button-con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.button-minus{
+    text-align: center;
+    border: 2px solid black;
+    background-color: aquamarine;
+    border-radius: 10px;
+    padding: 10px 20px;
+
+}
+.button-minus:hover{
+    background-color: rgb(124, 223, 223);
+}
+picture{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 300px;
+}
